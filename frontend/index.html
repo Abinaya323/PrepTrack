@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>PrepTrack | Placement Preparation</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -12,7 +14,9 @@
 
     <div class="container">
 
+        <!-- Sidebar -->
         <aside class="sidebar">
+
             <h2>PrepTrack</h2>
 
             <nav>
@@ -22,16 +26,26 @@
                 <a href="#subjects">Coding</a>
                 <a href="#goals">Study Planner</a>
             </nav>
+
         </aside>
 
+
+        <!-- Main Content -->
         <main class="main-content">
 
+            <!-- Header -->
             <header>
-                <h1>Welcome to PrepTrack!</h1>
-                <p>Your placement preparation journey starts here.</p>
+                <h1 id="projectName">Loading...</h1>
+
+                <p id="serverMessage">
+                    Connecting to server...
+                </p>
             </header>
 
+
+            <!-- Dashboard Statistics -->
             <section class="stats">
+
                 <div class="card">
                     <h3>Study Progress</h3>
                     <p id="progress">0%</p>
@@ -44,35 +58,57 @@
 
                 <div class="card">
                     <h3>Daily Target</h3>
-                    <p>2 Hours</p>
+                    <p id="dailyTarget">Loading...</p>
                 </div>
+
+                <div class="card">
+                    <h3>Total Subjects</h3>
+                    <p id="totalSubjects">Loading...</p>
+                </div>
+
             </section>
 
+
+            <!-- Preparation Areas -->
             <section id="subjects">
+
                 <h2>My Preparation Areas</h2>
 
                 <div class="subjects">
+
                     <div class="subject-card">
                         <h3>Quantitative Aptitude</h3>
-                        <p>Practice mathematics and shortcuts.</p>
+                        <p>
+                            Practice mathematics and shortcuts.
+                        </p>
                     </div>
 
                     <div class="subject-card">
                         <h3>Logical Reasoning</h3>
-                        <p>Improve your logical thinking.</p>
+                        <p>
+                            Improve your logical thinking.
+                        </p>
                     </div>
 
                     <div class="subject-card">
                         <h3>Coding Practice</h3>
-                        <p>Learn Java, C++ and JavaScript.</p>
+                        <p>
+                            Learn Java, C++ and JavaScript.
+                        </p>
                     </div>
+
                 </div>
+
             </section>
 
+
+            <!-- Daily Study Goals -->
             <section id="goals">
+
                 <h2>Today's Study Goals</h2>
 
                 <div class="goals">
+
                     <label>
                         <input type="checkbox" class="goal">
                         Practice 10 aptitude questions
@@ -92,12 +128,17 @@
                         <input type="checkbox" class="goal">
                         Revise today's topics
                     </label>
+
                 </div>
+
             </section>
 
         </main>
+
     </div>
 
+
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
